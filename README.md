@@ -2,7 +2,7 @@
 
 A desktop-based educational fraud-monitoring application built with **Python and Tkinter**.
 It is a local demonstration system, not a production banking or payment security product.
-
+Project Developers: Abiha & Hamd
 ## Features
 - Graphical dashboard with transaction totals and flagged-transaction count.
 - Add transactions through a form (no console interaction required).
