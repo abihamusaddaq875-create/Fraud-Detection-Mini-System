@@ -1,0 +1,68 @@
+[
+  {
+    "transaction_id": "TX-A0987E1FF4",
+    "customer_id": "C101",
+    "amount": 2000.0,
+    "merchant": "Super Mart",
+    "category": "Retail",
+    "timestamp": "2026-11-27T23:48:02+05:00",
+    "status": "Legitimate",
+    "risk_score": 0,
+    "reasons": "No rule triggered"
+  },
+  {
+    "transaction_id": "TX-CC86C3B206",
+    "customer_id": "C102",
+    "amount": 75000.0,
+    "merchant": "Demo Exchange",
+    "category": "Crypto",
+    "timestamp": "2026-11-27T23:49:36+05:00",
+    "status": "Flagged",
+    "risk_score": 75,
+    "reasons": "High transaction amount; High-risk merchant category"
+  },
+  {
+    "transaction_id": "TX-620B2E3B23",
+    "customer_id": "C102",
+    "amount": 6000.0,
+    "merchant": "Demo Exchange",
+    "category": "Crypto",
+    "timestamp": "2026-11-27T23:50:54+05:00",
+    "status": "Legitimate",
+    "risk_score": 35,
+    "reasons": "High-risk merchant category"
+  },
+  {
+    "transaction_id": "TX-4E7536D3C6",
+    "customer_id": "C102",
+    "amount": 70000.0,
+    "merchant": "Demo Exchange",
+    "category": "Crypto",
+    "timestamp": "2026-11-27T23:51:45+05:00",
+    "status": "Flagged",
+    "risk_score": 100,
+    "reasons": "High transaction amount; High-risk merchant category; Unusual transaction frequency"
+  },
+  {
+    "transaction_id": "TX-F7D346FCB1",
+    "customer_id": "C101",
+    "amount": 5000.0,
+    "merchant": "Demo Exchange",
+    "category": "Retail",
+    "timestamp": "2026-11-28T00:35:50+05:00",
+    "status": "Legitimate",
+    "risk_score": 0,
+    "reasons": "No rule triggered"
+  },
+  {
+    "transaction_id": "TX-EF871EE66E",
+    "customer_id": "C103",
+    "amount": 6000.0,
+    "merchant": "Demo Exchange",
+    "category": "Retail",
+    "timestamp": "2026-11-29T23:03:11+05:00",
+    "status": "Legitimate",
+    "risk_score": 0,
+    "reasons": "No rule triggered"
+  }
+]
